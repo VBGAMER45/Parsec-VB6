@@ -106,7 +106,6 @@ pixelspace/
 ## Credits
 
 - **Original Parsec** (1982) - Texas Instruments
-- **VB6 Recreation** - PixelSpace
 
 ## License
 
