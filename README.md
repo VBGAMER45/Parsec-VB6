@@ -1,6 +1,6 @@
 # PARSEC VB6 - Space Shooter
 
-A faithful recreation of the classic 1982 TI-99/4A game **Parsec** built in Visual Basic 6.
+An insspired space shooter game of the classic 1982 TI-99/4A game **Parsec** built in Visual Basic 6.
 
 ## About
 
